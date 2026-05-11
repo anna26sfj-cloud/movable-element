@@ -1,0 +1,15 @@
+body {
+  height: 100vh;
+  margin: 0;
+  background-color: lightskyblue;
+}
+
+#box {
+  width: 80px;
+  height: 80px;
+  background-color: hotpink;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  padding: 20px;
+}
